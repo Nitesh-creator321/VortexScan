@@ -1,0 +1,22 @@
+# Node environments
+node_modules/
+dist/
+build/
+.env
+
+# Python environments
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+*.sqlite3
+*.db
+vortex_core/audit_history.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
