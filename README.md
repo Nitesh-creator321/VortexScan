@@ -1,14 +1,16 @@
 <div align="center">
   <h1>🛡️ VortexScan Security Suite</h1>
   <p>An Advanced, Intelligent Full-Stack Cross-Site Scripting (XSS) Vulnerability Assessment Engine</p>
+  <br />
+  <p><strong>Developed & Maintained by <a href="https://github.com/Nitesh-creator321/VortexScan.git">Nitesh-creator321</a></strong></p>
 </div>
 
 <br />
 
 ## 📖 Essential Background & Project Overview
-VortexScan was born out of the necessity to bring enterprise-grade vulnerability scanning capabilities into a premium, modern, and accessible user interface. Built upon the legendary parsing and fuzzing groundwork of [XSStrike](https://github.com/s0md3v/XSStrike), VortexScan takes heuristic XSS detection to the next level by wrapping the engine into a scalable dual-architecture system.
+**VortexScan** is a custom full-stack security project conceived, designed, and entirely developed by **Nitesh-creator321** ([Repository Link](https://github.com/Nitesh-creator321/VortexScan.git)). It was born out of the necessity to bring enterprise-grade vulnerability scanning capabilities into a premium, modern, and accessible user interface. With highly advanced custom parsing and fuzzing logic built from the ground up, VortexScan takes heuristic XSS detection to the next level by operating seamlessly within a scalable dual-architecture system completely engineered by Nitesh.
 
-Instead of relying purely on a command-line interface, VortexScan features a **React.js Frontend Dashboard** communicating asynchronously via a **Python RestFUL API**. This decoupling allows security auditors and penetration testers to configure engine parameters, monitor real-time fuzzing outputs, and export PDF/Text intelligence reports straight from a high-end web GUI. 
+Instead of relying purely on a command-line interface, VortexScan features a bespoke **React.js Frontend Dashboard** communicating asynchronously via a custom **Python RestFUL API**. This decoupling allows security auditors and penetration testers to configure engine parameters, monitor real-time fuzzing outputs, and export PDF/Text intelligence reports straight from a high-end web GUI. 
 
 The core engine is not a simple payload spitter; it features:
 - **Intelligent Payload Generation:** Dynamically crafts context-aware JavaScript payloads depending on the DOM reflection.

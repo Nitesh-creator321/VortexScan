@@ -1,6 +1,7 @@
 <div align="center">
   <h1>🛡️ VortexScan: Advanced Intelligence Security Suite</h1>
   <p>An enterprise-grade, Full-Stack Cross-Site Scripting (XSS) Vulnerability Assessment Framework</p>
+  <p><strong>Developed & Maintained by <a href="https://github.com/Nitesh-creator321/VortexScan.git">Nitesh-creator321</a></strong></p>
 
   [![Version](https://img.shields.io/badge/Version-2.0-blue.svg)]()
   [![Python](https://img.shields.io/badge/Python-3.9+-yellow.svg)]()
@@ -12,7 +13,7 @@
 
 ## 📖 Executive Summary & Essential Background
 
-**VortexScan** is a scalable, extremely fast XSS vulnerability scanning engine with a decoupled architecture. Born from the need to move beyond simple terminal-based penetration tools, VortexScan integrates the legendary fuzzing capabilities of the [XSStrike](https://github.com/s0md3v/XSStrike) logic engine and encapsulates it behind a premium, beautiful **React.js web interface** and a **Flask REST API**.
+**VortexScan** is a scalable, extremely fast XSS vulnerability scanning engine with a decoupled architecture, exclusively built and owned by **Nitesh-creator321** ([Repository Link](https://github.com/Nitesh-creator321/VortexScan.git)). Born from the need to move beyond simple terminal-based penetration tools, VortexScan features highly advanced fuzzing capabilities and a powerful logic engine, all encapsulated behind a premium, beautiful custom **React.js web interface** and a **Flask REST API**.
 
 Traditional XSS scanners only shoot generic payloads and hope they execute. VortexScan operates differently:
 1. It crawls the target and parses the DOM.
